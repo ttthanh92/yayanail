@@ -1,7 +1,8 @@
 {
   "compilerOptions": {
+    "baseUrl": "src",
     "paths": {
-      "npm install framer-motion lucide-react@/*": ["./src/*"]
+      "@/*": ["*"]
     }
   }
 }
